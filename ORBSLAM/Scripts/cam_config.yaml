@@ -1,0 +1,44 @@
+%YAML:1.0
+
+# Camera Parameters
+Camera.type: "PinHole"
+
+# Camera resolution
+Camera.width: 320
+Camera.height: 240
+
+# Camera calibration: calibrate.py di 320x240, 30 sampel, RMS 0.39 px, k3 dikunci 0
+Camera.fx: 329.65
+Camera.fy: 329.53
+Camera.cx: 166.70
+Camera.cy: 114.30
+
+Camera.k1: 0.133918
+Camera.k2: -0.333328
+Camera.p1: -0.000935
+Camera.p2: 0.004658
+
+# Camera frames per second
+Camera.fps: 30.0
+
+# Color order of the images (0: BGR, 1: RGB. Ignored if images are gray)
+Camera.RGB: 0
+
+# ORB Parameters
+ORBextractor.nFeatures: 1000
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 15
+ORBextractor.minThFAST: 5
+
+# Viewer parameters
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1.0
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2.0
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3.0
+Viewer.ViewpointX: 0.0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -1.8
+Viewer.ViewpointF: 500.0
