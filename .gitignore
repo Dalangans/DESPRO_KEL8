@@ -1,0 +1,5 @@
+# Hasil antara COLMAP yang besar (tidak perlu di repo)
+COLMAP/**/stereo/
+*.db
+*.vis
+# File .ply (fused.ply, ResultClear.ply) TIDAK diabaikan: disimpan lewat Git LFS (lihat .gitattributes)
